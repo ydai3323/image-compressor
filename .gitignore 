@@ -1,0 +1,6 @@
+.idea/
+venv/
+.venv/
+.DS_Store
+__pycache__/
+output_webp/
